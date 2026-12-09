@@ -2,6 +2,8 @@
 
 This project models customers, orders, products, and order items with relational constraints and demonstrates reporting queries across SQLite and MySQL-compatible SQL.
 
+**Project completion:** August 2025
+
 ## Database model
 
 - `customers`: customer identity and location
