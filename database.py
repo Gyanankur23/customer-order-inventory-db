@@ -9,7 +9,7 @@ CREATE TABLE customers (
     customer_name TEXT NOT NULL,
     email TEXT NOT NULL UNIQUE,
     city TEXT NOT NULL
-);
+); 
 CREATE TABLE products (
     product_id INTEGER PRIMARY KEY,
     product_name TEXT NOT NULL,
